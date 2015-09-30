@@ -1,1 +1,1 @@
-**Footer**
+This footer is also editable via GitHub!
