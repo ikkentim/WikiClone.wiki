@@ -1,8 +1,1 @@
-- This
-- Is
-- A
-- *Side*
-- `Foo`
-- **Bar**
-- [Linkzzz](#linkzzz)
-- [ParkitectNexus](https://parkitectnexus.com)
+This sidebar is also editable on GitHub!
