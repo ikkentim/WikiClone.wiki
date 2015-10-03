@@ -2,6 +2,8 @@ Welcome to the WikiClone wiki!
 
 ---
 
+[Installation](#installation)
+
 WikiClone
 =========
 
