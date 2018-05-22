@@ -6,7 +6,7 @@ Welcome to the WikiClone wiki!
 - [Storage](#storage)
 - [Repository Types](#repository-types)
 - [Tags and Branches](#tags-and-branches)
-- [URLs and routes](urls-and-routes)
+- [URLs and routes](#urls-and-routes)
 
 WikiClone
 =========
